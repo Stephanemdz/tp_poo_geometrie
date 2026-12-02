@@ -5,8 +5,7 @@ public class Triangle extends Forme{
     private double coteB;
     private double coteC;
 
-    private Triangle(double coteA, double coteB, double coteC, Point position){
-        super(position);
+    public Triangle(double coteA, double coteB, double coteC){
         if (coteA <= 0 || coteB <= 0 || coteC <= 0) {
             throw new IllegalArgumentException("Les trois côtés doivent être superieur à 0.");
         }
