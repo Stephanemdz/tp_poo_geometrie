@@ -1,6 +1,6 @@
 package geometrie;
 
-public class Rectangle {
+public class Rectangle extends Forme{
     private double longueur;
     private double largeur;
     private Point origine;
@@ -15,12 +15,16 @@ public class Rectangle {
     }
     double aire = 0;
     double perimetre =0;
-    public void calculerAire(){
+    public double calculerAire(){
         aire = (longueur*largeur);
+        return aire;
     }
-    public void calculerPerimètre(){
-        perimetre = (2*(longueur + largeur));
+
+    @Override
+    public double calculerPerimetre() {
+        return perimetre = (2*(longueur + largeur));
     }
+
 
 
     public int comparerAires(Rectangle r){

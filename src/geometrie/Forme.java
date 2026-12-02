@@ -17,4 +17,6 @@ public abstract class Forme {
 
     public void setPosition(Point position) {}
 
+    public abstract double calculerAire();
+    public abstract double calculerPerimetre();
 }

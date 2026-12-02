@@ -1,6 +1,6 @@
 package geometrie;
 
-public class Cercle {
+public class Cercle extends Forme{
         private double rayon;
         private Point centre;
 
@@ -11,10 +11,13 @@ public class Cercle {
         public Cercle(double rayon) {
         this(rayon, new Point(0, 0));
         }
-        public void calculerAire(){
+        @Override
+        public double calculerAire(){
             double aire = Math.PI * (rayon *rayon);
+            return aire;
         }
-        public void calculerPerimetre(){
+        public double calculerPerimetre(){
             double perimetre = 2 * Math.PI * rayon;
+            return perimetre;
         }
 }
