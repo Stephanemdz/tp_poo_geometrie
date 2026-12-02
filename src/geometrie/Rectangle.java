@@ -21,13 +21,12 @@ public class Rectangle {
     public void calculerPerimètre(){
         perimetre = (2*(longueur + largeur));
     }
-    double comparer= 0;
+
 
     public int comparerAires(Rectangle r){
         this.calculerAire();
         r.calculerAire();
-
-        comparer = (this.aire - r.aire);
+        double comparer = (this.aire - r.aire);
         if(comparer<0) {
             return 1;
         }
